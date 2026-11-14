@@ -387,7 +387,8 @@ Production-oriented APIs with authentication, database integration, optimization
 <td align="center">
 
 <a href="https://leetcode.com/u/durgaprasadcodes/">
-<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="32"/>
+<!-- <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="32"/> -->
+<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/07990f03-4366-453a-952d-4d639b009d65" />
 <br/>
 <b>LeetCode</b>
 <br/>
