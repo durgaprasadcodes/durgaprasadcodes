@@ -346,7 +346,7 @@ Production-oriented APIs with authentication, database integration, optimization
 <td align="center" width="180">
 
 <a href="https://durgaprasadcodes.vercel.app">
-<img src="https://cdn.simpleicons.org/vercel/000000" width="32"/>
+<img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/5bb6e892-01c8-464d-a328-c12030755d15" />
 <br/>
 <b>Portfolio</b>
 <br/>
@@ -357,8 +357,7 @@ Production-oriented APIs with authentication, database integration, optimization
 
 <td align="center" width="180">
 
-<a href="https://www.linkedin.com/in/durgaprasadkota">
-<img src="https://unpkg.com" width="32"/>
+<img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/aae2697a-2f41-4528-818c-0d66f9c2093c" />
 
 <br/>
 <b>LinkedIn</b>
@@ -371,7 +370,7 @@ Production-oriented APIs with authentication, database integration, optimization
 <td align="center" width="180">
 
 <a href="https://github.com/durgaprasadcodes">
-<img src="https://cdn.simpleicons.org/github/181717" width="32"/>
+<img width="37" height="37" alt="image" src="https://github.com/user-attachments/assets/6e48e7af-1316-443c-8244-8ff9bfea39c4" />
 <br/>
 <b>GitHub</b>
 <br/>
@@ -387,8 +386,7 @@ Production-oriented APIs with authentication, database integration, optimization
 <td align="center">
 
 <a href="https://leetcode.com/u/durgaprasadcodes/">
-<!-- <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="32"/> -->
-<img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/07990f03-4366-453a-952d-4d639b009d65" />
+<img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/07990f03-4366-453a-952d-4d639b009d65" />
 <br/>
 <b>LeetCode</b>
 <br/>
@@ -400,7 +398,7 @@ Production-oriented APIs with authentication, database integration, optimization
 <td align="center">
 
 <a href="mailto:durgaprasad04289@gmail.com">
-<img src="https://cdn.simpleicons.org/gmail/EA4335" width="32"/>
+<img width="34" height="32" alt="image" src="https://github.com/user-attachments/assets/1be9ab4c-068d-4fcf-ae6b-f0be99c20d52" />
 <br/>
 <b>Email</b>
 <br/>
@@ -410,8 +408,7 @@ Production-oriented APIs with authentication, database integration, optimization
 </td>
 
 <td align="center">
-
-<img src="https://cdn.simpleicons.org/github/7C3AED" width="32"/>
+<img width="35" height="35" alt="image" src="https://github.com/user-attachments/assets/68a9023b-831f-4432-9d3d-d1af80a7e994" />
 <br/>
 <b>Open Source</b>
 <br/>
