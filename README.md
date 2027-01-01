@@ -55,7 +55,7 @@ I work across the application stack, from building REST APIs and database archit
 🌐<br/>
 <b>Frontend</b><br/>
 <sub>
-<img src="https://skillicons.dev/icons?i=react,html,css"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,js"/>
 React</sub>
 
 </td>
@@ -78,7 +78,7 @@ Django • FastAPI</sub>
 
 🗄️<br/>
 <b>Database</b><br/>
-<sub>PostgreSQL • Supabase</sub>
+<sub><img src="https://skillicons.dev/icons?i=postgres,redis,supabase"/>PostgreSQL • PGVector • Redis • Supabase</sub>
 
 </td>
 
@@ -88,7 +88,7 @@ Django • FastAPI</sub>
 
 🤖<br/>
 <b>Machine Learning</b><br/>
-<sub>Scikit-learn • TensorFlow • PyTorch</sub>
+<sub><img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>Scikit-learn • TensorFlow • PyTorch</sub>
 
 </td>
 
@@ -98,7 +98,7 @@ Django • FastAPI</sub>
 
 🧠<br/>
 <b>RAG / GenAI</b><br/>
-<sub>LangChain • Embeddings • Vector Search</sub>
+<sub>LangChain • LangGraph • Embeddings • Vector • RAG</sub>
 
 </td>
 
@@ -206,6 +206,7 @@ Production-oriented APIs with authentication, database integration, optimization
 
 <br/><br/>
 
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgaprasadcodes&layout=compact&hide_border=true&theme=transparent"/>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=durgaprasadcodes&theme=react-dark"/>
 
 <br/><br/>
