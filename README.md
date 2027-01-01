@@ -202,14 +202,6 @@ Production-oriented APIs with authentication, database integration, optimization
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=durgaprasadcodes&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"/>
-
-<br/><br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgaprasadcodes&layout=compact&hide_border=true&theme=transparent"/>
-
-<br/><br/>
-
 <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=durgaprasadcodes&hide_border=true&theme=transparent"/>
 
 <br/><br/>
