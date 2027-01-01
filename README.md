@@ -202,15 +202,19 @@ Production-oriented APIs with authentication, database integration, optimization
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=durgaprasadcodes"/>
-
-<br/><br/>
-
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=durgaprasadcodes&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"/>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=durgaprasadcodes&theme=tokyonight"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durgaprasadcodes&layout=compact&hide_border=true&theme=transparent"/>
+
+<br/><br/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=durgaprasadcodes&hide_border=true&theme=transparent"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=durgaprasadcodes&theme=github-compact&hide_border=true"/>
 
 </div>
 
