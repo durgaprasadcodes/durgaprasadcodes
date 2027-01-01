@@ -107,8 +107,8 @@ Django • FastAPI</sub>
 <td align="center">
 
 🚀<br/>
-<b>Deployment</b><br/>
-<sub>Docker • Vercel • Render</sub>
+<b>Deployment & Infrastructure </b><br/>
+<sub><img src="https://skillicons.dev/icons?i=docker,render,git,github,vercel"/>Docker • Vercel • Render • Git • Githib</sub>
 
 </td>
 
